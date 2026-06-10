@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Télécharger Prayer Pro</title>
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #0F1115 0%, #1c212a 100%);
+            --card-bg: rgba(24, 27, 34, 0.8);
+            --accent-blue: #0078D7;
+            --text-main: #FFFFFF;
+            --text-muted: #A5A8AE;
+        }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-main);
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            text-align: center;
+            max-width: 400px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        p { color: var(--text-muted); margin-bottom: 30px; line-height: 1.6; }
+        .download-btn {
+            background-color: var(--accent-blue);
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,120,215,0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Prayer Pro</h1>
+        <p>Gardez vos horaires de prière sous les yeux, avec style et simplicité.<br>Disponible pour Windows.</p>
+        <a href="Output/PrayerProSetup.exe" class="download-btn">Télécharger maintenant</a>
+    </div>
+</body>
+</html>
